@@ -1,0 +1,21 @@
+# Dependencies (restored with npm install)
+node_modules/
+
+# Build output (recreated with npm run build)
+dist/
+dist-ssr/
+
+# Local environment / secret files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor & OS clutter
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
